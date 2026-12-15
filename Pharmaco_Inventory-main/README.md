@@ -110,9 +110,7 @@ Pharmaco_Inventory-main/
 - [LinkedIn](https://www.linkedin.com/in/venkatasaireddy-peddireddy/)
 - [GitHub](https://github.com/venkatasai8120)
 
-## Attribution
 
-The supplied project README credits **Huzaifa Basharat** as the original developer.
 
 ## License
 
