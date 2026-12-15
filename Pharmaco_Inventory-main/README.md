@@ -1,87 +1,120 @@
-# 💊 Pharmacy Inventory Management Dashboard — ASP.NET Core MVC App
+# 💊 Pharmacy Inventory Management Dashboard
 
-> A full-featured **Pharmacy Inventory Management System** built with **ASP.NET Core MVC** and **Razor Pages**, featuring real-time analytics, clean UI, and complete admin control over inventory, suppliers, and orders.
+A pharmacy inventory management application built with ASP.NET Core, Razor Pages, Entity Framework Core, and SQL Server. It provides tools for managing products, suppliers, orders, and inventory reports.
 
----
+## Features
 
-## 📌 Features
+- **Product Management:** Add, view, update, and delete products.
+- **Category Management:** Organize inventory into categories.
+- **Supplier Management:** Maintain supplier information.
+- **Order Management:** Create and manage orders.
+- **Dashboard and Reports:** View inventory summaries and analytics.
+- **User Management:** Manage application users.
+- **Environment Configuration:** Configure database connections through environment variables.
 
-- 📦 Full **Product Management** (Create, Read, Update, Delete)
-- 🚚 **Supplier Management** with contact details and history
-- 🧾 **Order Management** including order details & history
-- 📊 **Analytics Dashboard** with interactive graphs and charts
-- 🔐 Secure configuration using environment variables
-- 🎯 Developed with clean architecture and scalable code
-
----
-
-## 📷 Few Screenshots
+## Screenshots
 
 | Dashboard | Analytics | Product Management |
-|----------|-----------|--------------------|
+| --- | --- | --- |
 | ![Dashboard](screenshots/dashboard.png) | ![Analytics](screenshots/analytics.png) | ![Products](screenshots/products.png) |
 
----
+## Technologies Used
 
-## 🚀 Getting Started
+- C#
+- ASP.NET Core and Razor Pages
+- Entity Framework Core
+- SQL Server
+- Chart.js
+- Tailwind CSS
+- Visual Studio
 
-### ✅ Prerequisites
+## Getting Started
 
-- [.NET 6+ SDK](https://dotnet.microsoft.com/download)
-- [SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads)
-- [Visual Studio 2022+](https://visualstudio.microsoft.com/)
+### Prerequisites
+
+- .NET SDK matching the target framework in `Inventory_Management_Dashboard.csproj`
+- SQL Server
+- Entity Framework Core CLI tools compatible with the project
+- Visual Studio or Visual Studio Code
 - Git
 
----
+### 1. Clone the Repository
 
-### 🔧 How to Run Locally
+```bash
+git clone https://github.com/venkatasai8120/Pharmacy-Inventory-Management-Dashboard.git
+cd Pharmacy-Inventory-Management-Dashboard/Pharmaco_Inventory-main/Inventory_Management_Dashboard
+```
 
-1. **Clone the repository:**
+### 2. Configure the Database
 
-   ```bash
-   git clone https://github.com/huzaifa-190/Pharmaco_Inventory
-   cd Pharmaco_Inventory/Inventory_Management_Dashboard/
+Create a `.env` file inside the application folder, using `.env.sample` as a reference.
 
-2. **Create .env file inside the project folder and update this content:**
+Set your SQL Server connection string:
 
-   ````bash
-   LOCAL_SQL_CONNECTION_STRING = Server=<YOUR_MACHINE_NAME>;Database=inventoryDB;Trusted_Connection=True;TrustServerCertificate=True
-   
-3. **Apply database migrations (if not already applied):**
+```dotenv
+LOCAL_SQL_CONNECTION_STRING="Server=YOUR_MACHINE_NAME;Database=inventoryDB;Trusted_Connection=True;TrustServerCertificate=True"
+```
 
-   ````bash   
-   dotnet ef database update
+Replace `YOUR_MACHINE_NAME` with your SQL Server instance name.
 
-4. **Run the application:**
+Keep actual credentials out of version control.
 
-   ````bash
-   dotnet run
+### 3. Restore Dependencies
 
-5. **Visit the app in your browser:**
+```bash
+dotnet restore
+```
 
-   ````bash
-   https://localhost:7185
+### 4. Apply Database Migrations
 
----
+```bash
+dotnet ef database update
+```
 
-## 🧠 Technologies Used
+Ensure SQL Server is running and the connection string is configured correctly.
 
-- **ASP.NET Core MVC** with Razor Pages  
-- **Entity Framework Core**
-- **SQL Server**  
-- **Chart.js** for visual analytics  
-- **Tailwind CSS** for UI
-- **Visual Studio**  
-- **C#**
+### 5. Run the Application
 
----
+```bash
+dotnet run
+```
 
-## 👤 Author
+Open the application URL printed in the terminal.
 
-**Huzaifa Basharat**  
-[LinkedIn](https://www.linkedin.com/in/huzaifa-basharat-941a01283/) • [GitHub](https://github.com/huzaifa-190) • [Portfolio](https://huzaifa-basharat.vercel.app/)
+## Project Structure
 
----
+```text
+Pharmaco_Inventory-main/
+├── Inventory_Management_Dashboard.sln
+├── Inventory_Management_Dashboard/
+│   ├── Data/
+│   ├── Helpers/
+│   ├── Migrations/
+│   ├── Models/
+│   ├── Pages/
+│   ├── Properties/
+│   ├── wwwroot/
+│   ├── .env.sample
+│   ├── appsettings.json
+│   ├── Inventory_Management_Dashboard.csproj
+│   ├── package.json
+│   └── Program.cs
+├── screenshots/
+└── README.md
+```
 
+## Maintainer
 
- 
+**Venkata Sai Reddy Peddireddy**
+
+- [LinkedIn](https://www.linkedin.com/in/venkatasaireddy-peddireddy/)
+- [GitHub](https://github.com/venkatasai8120)
+
+## Attribution
+
+The supplied project README credits **Huzaifa Basharat** as the original developer.
+
+## License
+
+Retain applicable original copyright and license notices.
+Third-party libraries remain subject to their respective licenses.
